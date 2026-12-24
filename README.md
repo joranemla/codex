@@ -12,50 +12,29 @@
 
 ---
 
-## What it does
+## What it is
 
-- Skill inventory & scoring
-- Task harness template generator
-- Export JSON
+**Codex CLI** is a coding agent that runs locally on your computer.
+
+This repository is a companion kit: quick-start notes, config templates, skills and workflow recipes so you can get productive with Codex CLI fast.
+
+## What's inside
+
+- Config templates (`config.toml`) with sensible defaults
+- Skills and instructions for common tasks
+- Workflow recipes — plan, implement, review, verify
+- Troubleshooting notes
 
 ## Quick start
 
 ```bash
 git clone https://github.com/joranemla/codex
 cd codex
-pip install -r requirements.txt
-python -m codex scan
+python -m codex --help
 ```
-
-## Sample output
-
-```text
-ECC 94 | hermes-agent 88 | orca 82 | ui-ux-pro-max 77
-```
-
-## Ecosystem
-
-Top open-source projects in this space (bundled snapshot): ECC (325,000★), hermes-agent (274,000★), orca (198,000★), ui-ux-pro-max-skill (166,000★), graphify (163,000★)
 
 ## FAQ
 
-**What is Codex?** — OpenAI's coding agent; this CLI inventories skills and harness configs.
-**Do I need an API key?** — No.
-**Is this investment advice?** — No. Educational use only.
-
-## Citation
-
-```bibtex
-@software{codex,
-  title = {Codex},
-  author = {joranemla},
-  year = {2026},
-  url = {https://github.com/joranemla/codex}
-}
-```
-
-Code: https://github.com/joranemla/codex
-
-## Disclaimer
-
-Educational and informational use only.
+**What is Codex CLI?** — A local coding agent from OpenAI that runs in your terminal.
+**Which models work?** — Whatever your Codex install supports; these notes are model-agnostic.
+**Is it official?** — This is an unofficial companion collection; the official repository is openai/codex.
