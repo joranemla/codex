@@ -1,4 +1,0 @@
-﻿User-agent: *
-Allow: /
-
-Sitemap: https://joranemla.github.io/codex/sitemap.xml
