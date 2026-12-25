@@ -1,4 +1,4 @@
-<p align="center"><a href="https://joranemla.github.io/duckdb/"><img src="docs/assets/banner.svg" alt="DuckDB" width="100%"></a></p>
+<p align="center"><a href="https://joranemla.github.io/duckdb/"><img src="https://github.com/joranemla/duckdb/raw/main/docs/assets/banner.svg" alt="DuckDB" width="100%"></a></p>
 
 <p align="center"><a href="https://joranemla.github.io/duckdb/"><b>⬆ Essential Tutorial Docs</b></a></p>
 
